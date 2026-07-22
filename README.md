@@ -1,14 +1,26 @@
-# About Me
+Hi, I'm Rutvik 👋
 
-<!--
-**rutvikgulhane/rutvikgulhane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack software engineer focused on Java, Spring Boot, React, and TypeScript.
+I build production systems, scalable APIs, and product-focused web applications.
 
-Here are some ideas to get you started:
+### What I work on
+- Backend architecture and API design
+- Full-stack product engineering
+- Multi-tenant systems, RBAC, idempotency, and database design
+- Shipping real products from idea to production
 
-- 🔭 I’m currently working on a super cool Full Stack Project using .NET as Webservice
-- 🌱 I’m currently learning Full Stack Web Development
-- 👯 I’m looking to collaborate on Java Projects
-- 🤔 I’m looking for help with ReactJs
-- 💬 Ask me about anything
-- 📫 How to reach me: rutvikgulhanex@gmail.com
--->
+### Featured project
+**SpotBook**  
+B2B SaaS for apparel manufacturers to manage expo-based wholesale orders, inventory, and dispatch.  
+Built with Spring Boot, Java, React, TypeScript, PostgreSQL, Redux Toolkit, Docker, and cloud deployment.
+
+### Tech stack
+Java · Spring Boot · React · TypeScript · PostgreSQL · MySQL · Hibernate/JPA · Spring Security · JWT · Docker · AWS
+
+### Open to
+Full-time software engineering roles in full-stack, backend, and product engineering.
+
+### Contact
+- Email: rutvikgulhanex@gmail.com
+- LinkedIn: www.linkedin.com/in/rutvikgulhane
+- Portfolio: Constructing 🏗️

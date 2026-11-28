@@ -4,8 +4,6 @@ Software Engineer focused on backend and full-stack product engineering.
 
 I build production systems with Java, Spring Boot, React, TypeScript, and PostgreSQL—from government-scale workflows to B2B SaaS products.
 
-**[Visit my portfolio → viknik.tech](https://viknik.tech)**
-
 [LinkedIn](https://www.linkedin.com/in/rutvikgulhane) · [Email](mailto:rutvikgulhanex@gmail.com)
 
 ## What I work on
